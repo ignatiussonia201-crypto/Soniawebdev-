@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoniaWebStudio – Premium Digital Services</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+<!-- ACCESS CODE SCREEN -->
+<div id="access-splash">
+  <h2>🔐 Enter Access Code</h2>
+  <p class="access-code" id="messyCode"></p>
+  <input type="text" id="codeInput" placeholder="Enter messy code" />
+  <button onclick="checkCode()">Unlock Website</button>
+  <p id="error"></p>
+</div>
+
+<!-- TOP NEWS TICKER -->
+<div id="top-news-ticker">
+  <p>🔥 SoniaWebStudio — Build with trust, quality, fast & affordable — AI videos • Flyers • Logos • Premium Web Design 🔥</p>
+</div>
+
+<!-- HEADER -->
+<header>
+  <nav>
+    <div class="logo">SoniaWebStudio</div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#payment-booking">Contact / Pay</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <h1>Premium <span>Web Design</span><br>AI Videos • Flyers • Logos</h1>
+  <p>We build stunning websites, AI videos, creative flyers, logos and smart AI solutions that help your business grow faster.</p>
+  <a class="btn" href="https://wa.me/2348138687594?text=Good%20day%20ma'am,%20my%20name%20is%20_____%20I%20am%20interested%20in%20your%20services.%20How%20do%20you%20charge%20please?">Chat on WhatsApp</a>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="container">
+  <div class="title"><h2>Our <span>Services</span></h2></div>
+  <div class="services">
+    <div class="card"><h3>Website Design</h3><p>Responsive, premium, fast websites built with modern designs.</p></div>
+    <div class="card"><h3>AI Videos</h3><p>Custom AI videos for marketing, social media, and business growth.</p></div>
+    <div class="card"><h3>Flyers & Logos</h3><p>High quality creative flyers and logos for all your branding needs.</p></div>
+    <div class="card"><h3>AI Assistant Setup</h3><p>Smart AI assistants for your website to respond instantly to clients.</p></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="container">
+  <div class="title"><h2>Our <span>Work</span></h2></div>
+  <div class="portfolio">
+    <div class="mockup">Website Design 1</div>
+    <div class="mockup">AI Video 1</div>
+    <div class="mockup">Flyer/Logo 1</div>
+    <div class="mockup">AI Assistant 1</div>
+    <div class="mockup">Website Design 2</div>
+    <div class="mockup">AI Video 2</div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="container">
+  <div class="title"><h2>Happy <span>Clients</span></h2></div>
+  <div class="testimonials" id="testimonial-slider"></div>
+</section>
+
+<!-- PAYMENT & BOOKING -->
+<section id="payment-booking" class="container">
+  <div class="title"><h2>Make Payment & Book Service</h2></div>
+
+  <div class="card" style="margin-bottom:20px;">
+    <h3>Pay Directly to SoniaWebStudio</h3>
+    <p>Bank: UBA</p>
+    <p>Account Name: Ignatius Sonia</p>
+    <p>Account Number: <span id="account-number">2306866326</span> <button onclick="copyAccount()">Copy</button></p>
+    <a class="btn" href="https://wa.me/2348138687594?text=Good%20day%20ma'am,%20I%20have%20paid.%20Please%20confirm." target="_blank">WhatsApp Confirmation</a>
+    <p class="ai-note">Once you pay, click WhatsApp button to notify us immediately.</p>
+  </div>
+
+  <div class="card">
+    <h3>Book a Service</h3>
+    <input type="text" id="bookName" placeholder="Your Name">
+    <input type="text" id="bookCity" placeholder="City">
+    <select id="bookService">
+      <option value="">Select Service</option>
+      <option>Website Design</option>
+      <option>AI Video</option>
+      <option>Flyer / Logo</option>
+      <option>AI Assistant Setup</option>
+    </select>
+    <button class="btn" onclick="addBooking()">Submit Booking</button>
+  </div>
+</section>
+
+<!-- ADMIN DASHBOARD -->
+<div id="admin-dashboard">
+  <h3>Admin Dashboard</h3>
+  <p>Total Orders: <span id="order-count">0</span></p>
+  <div id="orders-list"></div>
+</div>
+
+<!-- LIVE ORDER POPUP -->
+<div id="live-order-popup">Someone just booked <span id="live-service">Website Design</span>!</div>
+
+<!-- BOTTOM NEWS TICKER -->
+<div id="news-ticker"><p>✨ SoniaWebStudio — Build with trust, quality, fast & affordable — AI videos • Flyers • Logos • Premium Web Design ✨</p></div>
+
+<!-- AI CHAT BUTTON -->
+<div id="ai-chat">
+  <button id="ai-chat-button">💬</button>
+  <div id="ai-chat-box">
+    <input type="text" class="ai-input" placeholder="Type your message and hit Enter">
+    <div class="ai-typing" id="ai-typing" style="display:none">AI is typing...</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
